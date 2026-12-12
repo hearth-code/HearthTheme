@@ -98,7 +98,7 @@
     "@astrojs/sitemap": "^3.7.4",
     "@tailwindcss/vite": "^4.3.4",
     "astro": "^7.4.13",
-    "shiki": "^4.6.0",
+    "shiki": "^4.6.1",
     "tailwindcss": "^4.3.4"
   }
 }
